@@ -52,7 +52,6 @@ export default function App() {
         <a className="brand" href="/" aria-label="People directory home">
           <span>people<span className="brand-period">.</span></span>
         </a>
-        <span className="topbar-label">DIRECTORY</span>
       </header>
 
       <section className="directory" aria-labelledby="page-title">
@@ -91,7 +90,6 @@ export default function App() {
 
       <footer className="footer">
         <span>PEOPLE DIRECTORY</span>
-        <span>Made for making connections.</span>
       </footer>
     </main>
   );
