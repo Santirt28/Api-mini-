@@ -50,7 +50,6 @@ export default function App() {
     <main className="page-shell">
       <header className="topbar">
         <a className="brand" href="/" aria-label="People directory home">
-          <span className="brand-mark" aria-hidden="true">p</span>
           <span>people<span className="brand-period">.</span></span>
         </a>
         <span className="topbar-label">DIRECTORY</span>
@@ -58,8 +57,7 @@ export default function App() {
 
       <section className="directory" aria-labelledby="page-title">
         <div className="intro">
-          <p className="eyebrow"><span className="eyebrow-dot" /> YOUR COMMUNITY</p>
-          <h1 id="page-title">Good people,<br />all in one place.</h1>
+          <h1 id="page-title">Lets find<br />some people</h1>
           <p className="intro-copy">
             Get to know the people in your network. Search by name to find just
             the person you&apos;re looking for.

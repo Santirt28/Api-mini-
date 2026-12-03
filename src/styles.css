@@ -63,18 +63,6 @@ a {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border-radius: 9px;
-  background: var(--green);
-  color: white;
-  font-size: 19px;
-  line-height: 1;
-}
-
 .brand-period {
   color: var(--green);
 }
@@ -96,24 +84,6 @@ a {
 
 .intro {
   max-width: 580px;
-}
-
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0 0 20px;
-  color: var(--green);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-.eyebrow-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #85a78b;
 }
 
 h1 {
