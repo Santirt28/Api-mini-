@@ -4,6 +4,13 @@
 
 A searchable React user directory that loads people and their company details from the JSONPlaceholder API.
 
+## Features
+
+- Fetches users from the JSONPlaceholder API.
+- Searches users by name as you type.
+- Displays each user in a card with their name, email, and company.
+
+
 ## Run locally
 
 npm install
