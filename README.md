@@ -12,6 +12,7 @@ A searchable React user directory that loads people and their company details fr
 - Displays each person's name, email, and company.
 - Uses separate `SearchBar`, `UserList`, and `UserCard` components.
 - Responsive layout with a clear, accessible search interface.
+- Keeps user cards still when hovered, without animation.
 
 ## Run locally
 
