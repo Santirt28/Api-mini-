@@ -58,8 +58,7 @@ export default function App() {
         <div className="intro">
           <h1 id="page-title">Lets find<br />some people</h1>
           <p className="intro-copy">
-            Get to know the people in your network. Search by name to find just
-            the person you&apos;re looking for.
+            Get to know the people in your network.
           </p>
         </div>
 
@@ -89,7 +88,7 @@ export default function App() {
       </section>
 
       <footer className="footer">
-        <span>PEOPLE DIRECTORY</span>
+        <span>PEOPLE</span>
       </footer>
     </main>
   );

@@ -191,13 +191,6 @@ h1 {
   border: 1px solid #eaebe7;
   border-radius: 10px;
   background: #fff;
-  transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
-}
-
-.user-card:hover {
-  transform: translateY(-2px);
-  border-color: #d7dfd5;
-  box-shadow: 0 8px 20px rgb(34 45 34 / 5%);
 }
 
 .avatar {
